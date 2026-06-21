@@ -4,6 +4,8 @@
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,dynamodb" width="260"/>
 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="60"/>
+
 
 
 ### A clean, practical reference for everyday SQL — from SELECT to window functions and indexing
